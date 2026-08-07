@@ -1,8 +1,8 @@
 # DEASRec
 
-**Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation** (KDD 2026) You can find our paper on [ACM Digital Library](https://dl.acm.org/doi/10.1145/3770855.3818208).
+**Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation** (KDD 2026). You can find our paper on [[ACM Digital Library](https://dl.acm.org/doi/10.1145/3770855.3818208)].
 
-This repository contains implementation of DEASRec built on the RecBole framework.
+This repository contains an implementation of DEASRec built on the RecBole framework.
 
 ![overall](img/overall.png)
 
@@ -25,7 +25,7 @@ This project evaluates the **DEASRec** model on the following benchmark datasets
 	* **Video Games**
 	* **Toys & Games**
 
-You can download the processed datasets from RecBole Library "[Google Drive](https://drive.google.com/drive/folders/1ahiLmzU7cGRPXf5qGMqtAChte2eYp9gI)" and place the files in `./dataset/`.
+You can download the processed datasets from the RecBole Library "[Google Drive](https://drive.google.com/drive/folders/1ahiLmzU7cGRPXf5qGMqtAChte2eYp9gI)" and place the files in `./dataset/`.
 
 ### Basic Usage
 
