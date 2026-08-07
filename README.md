@@ -1,6 +1,7 @@
 # DEASRec
 
-**Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation** (KDD 2026). You can find our paper on [[ACM Digital Library](https://dl.acm.org/doi/10.1145/3770855.3818208)].
+**Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation** (KDD 2026). 
+You can find our paper on [[ACM Digital Library](https://dl.acm.org/doi/10.1145/3770855.3818208)].
 
 This repository contains an implementation of DEASRec built on the RecBole framework.
 
