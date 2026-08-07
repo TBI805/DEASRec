@@ -74,10 +74,11 @@ This implementation is based on the [RecBole](https://github.com/RUCAIBox/RecBol
 If you find this work useful, please cite it as:
 
 ```bibtex
-@inproceedings{deasrec2026,
-	title={Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation},
-	author={Hu, Juntao and Zhou, Wei and Shen, Huayi and Wen, Junhao and Zhang, Hongyu},
-	booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining},
-	year={2026}
+@inproceedings{10.1145/3770855.3818208,
+	author = {Hu, Juntao and Zhou, Wei and Shen, Huayi and Wen, Junhao and Zhang, Hongyu},
+	title = {Purify and Generalize: Efficient Dual-End Adapters for Sequential Recommendation},
+	year = {2026},
+	booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+	pages = {1758–1769}
 }
 ```
