@@ -34,7 +34,7 @@ You can download the processed datasets from the RecBole Library "[Google Drive]
 Then run:
 
 ```bash
-python run_recbole.py --model=DEASRec --dataset=beauty
+python run_recbole.py --model=DEASRec --dataset=amazon-beauty-rating
 ```
 
 ### Optimal Hyperparameters (SASRec Backbone)
@@ -55,16 +55,16 @@ The following commands use `run_recbole.py` directly and append dataset-specific
 
 ```bash
 # Sports
-python run_recbole.py --model=DEASRec --dataset=sports --num_subspaces=4 --lambda_kl=0.01 --l2_reg_weight=5e-4 --max_noise_scale=1.0 --epsilon=0.3
+python run_recbole.py --model=DEASRec --dataset=amazon-sports-rating --num_subspaces=4 --lambda_kl=0.01 --l2_reg_weight=5e-4 --max_noise_scale=1.0 --epsilon=0.3
 
 # Video
-python run_recbole.py --model=DEASRec --dataset=video --num_subspaces=8 --lambda_kl=0.01 --l2_reg_weight=1e-4 --max_noise_scale=1.0 --epsilon=0.5
+python run_recbole.py --model=DEASRec --dataset=amazon-video-rating --num_subspaces=8 --lambda_kl=0.01 --l2_reg_weight=1e-4 --max_noise_scale=1.0 --epsilon=0.5
 
 # Toys
-python run_recbole.py --model=DEASRec --dataset=toys --num_subspaces=8 --lambda_kl=0.01 --l2_reg_weight=1e-4 --max_noise_scale=1.0 --epsilon=0.4
+python run_recbole.py --model=DEASRec --dataset=amazon-toys-rating --num_subspaces=8 --lambda_kl=0.01 --l2_reg_weight=1e-4 --max_noise_scale=1.0 --epsilon=0.4
 
 # Beauty
-python run_recbole.py --model=DEASRec --dataset=beauty --num_subspaces=2 --lambda_kl=0.01 --l2_reg_weight=5e-5 --max_noise_scale=1.5 --epsilon=0.5
+python run_recbole.py --model=DEASRec --dataset=amazon-beauty-rating --num_subspaces=2 --lambda_kl=0.01 --l2_reg_weight=5e-5 --max_noise_scale=1.5 --epsilon=0.5
 ```
 
 ## Acknowledgments
